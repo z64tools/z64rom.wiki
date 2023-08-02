@@ -134,7 +134,7 @@ My Commit Message
 
 # Custom DMA Entries
 
-You can have files of your choice injected into the rom gDmaDataTable indecies 0x20 - 0x100 ( 32 - 256 ). Create file `dma.cfg` in your project root directory.
+You can have files of your choice injected into the rom gDmaDataTable indecies 0x20 - 0x100 ( 32 - 256 ). Create file `dma.toml` in your project root directory.
 
 Example:
 ```ini
