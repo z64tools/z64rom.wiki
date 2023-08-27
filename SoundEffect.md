@@ -17,20 +17,32 @@ void SoundEffect_PlayHeld(SoundFile id, f32 vol, f32 pitch, f32 stepRelease, Vec
 
 SoundEffect_PlayOneshot
 - **sound**: The sound ID
-- **vol**: Volume. Default value: 1.0f ─ Range: 0.0f - 1.0f
-- **pitch**: Pitch. Default value: 1.0f ─ Range: 0.0f - 4.0f
+- **vol**: Volume. 
+  - Default value: 1.0f
+  - Range: 0.0f - 1.0f
+- **pitch**: 
+  - Default value: 1.0f
+  - Range: 0.0f - 4.0f
 - **pos**: Pointer to a position. If NULL, sound will be played centered.
-- **reverb**: Bigger value makes reverb louder. Default value: 0.1f ─ Range: 0.0f - 1.0f
+- **reverb**: Bigger value makes reverb louder.
+  - Default value: 0.1f
+  - Range: 0.0f - 1.0f
 - **range**: Sound range. Default value: 1000.0f
 - **origin**: Pointer to the origin of caller. For actors, use the instance, **this**. Always aim to have this pointing to something.
 
 SoundEffect_PlayHeld
 - **sound**: The sound ID
-- **vol**: Volume. Not recommended adjusting on the fly
-- **pitch**: Pitch. Can be adjusted on the fly
+- **vol**: Not recommended adjusting on the fly
+  - Default value: 1.0f
+  - Range: 0.0f - 4.0f
+- **pitch**: Can be adjusted on the fly
+  - Default value: 1.0f
+  - Range: 0.0f - 4.0f
 - **stepRelease**: How fast it releases. 1.0f is the fastest, lower value gives slower release.
 - **pos**: pointer to a position. If NULL, sound will be played centered.
-- **reverb**: Bigger value makes reverb louder. Default value: 0.1f ─ Range: 0.0f - 1.0f
+- **reverb**: Bigger value makes reverb louder.
+  - Default value: 0.1f
+  - Range: 0.0f - 1.0f
 - **range**: Sound range. Default value: 1000.0f
 - **origin**: Pointer to the origin of caller. For actors, use the instance, **this**. Always aim to have this pointing to something.
 
