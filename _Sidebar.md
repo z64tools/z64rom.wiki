@@ -26,6 +26,7 @@
   - [Limits](https://github.com/z64tools/z64rom/wiki/LibUser#limits)
   - [Asm Vanilla Hook](https://github.com/z64tools/z64rom/wiki/LibUser#asm-vanilla-hook)
   - [Useful New Functions](https://github.com/z64tools/z64rom/wiki/LibUser#useful-new-functions)
+  - [DMA Requests in z64rom](https://github.com/z64tools/z64rom/wiki/LibUser#dma-requests-in-z64rom)
 
 - [Object](https://github.com/z64tools/z64rom/wiki/Object)
   - [rom/object/](https://github.com/z64tools/z64rom/wiki/Object#romobject)
