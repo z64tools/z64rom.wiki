@@ -145,3 +145,37 @@ Example:
 	file = "src/font/Candara.width_table"
 	compress = true
 ```
+
+## DMA Requests in z64rom
+
+Due to the way that z64rom handles the DMA table and movement of data within the rom, rather than use the RomStart for DMA requests, these entries should be replaced with the correct indices.
+
+```c
+// Vanilla
+void Font_LoadMessageBoxIcon(Font* font, u16 icon) {
+    DmaMgr_SendRequest1(
+        font->iconBuf,
+        (u32)&_message_staticSegmentRomStart[4 * MESSAGE_STATIC_TEX_SIZE + icon * FONT_CHAR_TEX_SIZE],
+        FONT_CHAR_TEX_SIZE, 
+        "../z_kanfont.c", 
+        100
+    );
+}
+```
+```c
+// z64rom Replacement
+#include <uLib.h>  // MUST BE INCLUDED
+/*
+   z64ram = 0x8006EEBC
+   z64rom = 0xAE605C
+*/
+void Font_LoadMessageBoxIcon(Font* font, u16 icon) {
+    DmaMgr_SendRequest1(
+        font->iconBuf,
+        gDmaDataTable[18].vromStart + 4 * 0x1000 + icon * FONT_CHAR_TEX_SIZE,
+        FONT_CHAR_TEX_SIZE,
+        "",
+        0
+    );
+}
+```
